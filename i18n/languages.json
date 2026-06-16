@@ -1,0 +1,74 @@
+{
+  "languages": [
+    {
+      "translators": [],
+      "code": "en",
+      "countryCode": "US",
+      "flag": "🇺🇸",
+      "displayName": "English"
+    },
+    {
+      "translators": [],
+      "code": "zh-Hans",
+      "countryCode": "CN",
+      "flag": "🇨🇳",
+      "displayName": "Chinese (Simplified)"
+    },
+    {
+      "translators": [],
+      "code": "ru",
+      "countryCode": "RU",
+      "flag": "🇷🇺",
+      "displayName": "Russian"
+    },
+    {
+      "translators": [],
+      "code": "es-ES",
+      "countryCode": "ES",
+      "flag": "🇪🇸",
+      "displayName": "Spanish (Spain)"
+    },
+    {
+      "translators": [],
+      "code": "pt-BR",
+      "countryCode": "BR",
+      "flag": "🇧🇷",
+      "displayName": "Portuguese (Brazil)"
+    },
+    {
+      "translators": [],
+      "code": "de",
+      "countryCode": "DE",
+      "flag": "🇩🇪",
+      "displayName": "German"
+    },
+    {
+      "translators": [],
+      "code": "ja",
+      "countryCode": "JP",
+      "flag": "🇯🇵",
+      "displayName": "Japanese"
+    },
+    {
+      "translators": [],
+      "code": "fr",
+      "countryCode": "FR",
+      "flag": "🇫🇷",
+      "displayName": "French"
+    },
+    {
+      "translators": [],
+      "code": "ko",
+      "countryCode": "KR",
+      "flag": "🇰🇷",
+      "displayName": "Korean"
+    },
+    {
+      "translators": [],
+      "code": "pl",
+      "countryCode": "PL",
+      "flag": "🇵🇱",
+      "displayName": "Polish"
+    }
+  ]
+}
