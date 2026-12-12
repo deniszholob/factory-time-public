@@ -69,6 +69,13 @@
       "countryCode": "PL",
       "flag": "🇵🇱",
       "displayName": "Polish"
+    },
+    {
+      "translators": [ "itouch" ],
+      "code": "tr",
+      "countryCode": "TR",
+      "flag": "🇹🇷",
+      "displayName": "Turkish"
     }
   ]
 }
