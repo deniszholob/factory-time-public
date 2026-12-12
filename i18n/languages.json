@@ -71,7 +71,7 @@
       "displayName": "Polish"
     },
     {
-      "translators": [],
+      "translators": [ "itouch" ],
       "code": "tr",
       "countryCode": "TR",
       "flag": "🇹🇷",
